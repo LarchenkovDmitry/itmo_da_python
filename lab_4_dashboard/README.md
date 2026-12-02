@@ -1,16 +1,17 @@
-#### Скриншоты дашборда
 
-**Первичный анализ данных**
-![Первичный анализ](lab_4_dashboard/screenshots/01_data_analysis.png)
+## Скриншоты дашборда
 
-**Иерархическая кластеризация**
-![Иерархическая кластеризация](lab_4_dashboard/screenshots/02_hierarchical.png)
+### Первичный анализ данных
+![Первичный анализ](screenshots/01_data_analysis.png)
 
-**K-means**
-![K-means](lab_4_dashboard/screenshots/03_kmeans.png)
+### Иерархическая кластеризация
+![Иерархическая кластеризация](screenshots/02_hierarchical.png)
 
-**DBSCAN**
-![DBSCAN](lab_4_dashboard/screenshots/04_dbscan.png)
+### K-means
+![K-means](screenshots/03_kmeans.png)
 
-**Описание методов и результатов**
-![FAQ](lab_4_dashboard/screenshots/05_faq.png)
+### DBSCAN
+![DBSCAN](screenshots/04_dbscan.png)
+
+### Описание методов и результатов
+![FAQ](screenshots/05_faq.png)
